@@ -1,0 +1,13 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Товари</h2>
+<a href="{% url 'dfgkkla:product_create' %}">Додати товар</a>
+<ul>
+{% for product in products %}
+<li>{{ product.name }} - {{ product.price }} грн
+    <a href="{% url 'dfgkkla:product_edit' product.pk %}">Редагувати</a>
+    <a href="{% url 'dfgkkla:product_delete' product.pk %}">Видалити</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}

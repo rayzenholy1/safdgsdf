@@ -1,0 +1,17 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Покупці вказаного продавця</h2>
+<form method="get">
+<select name="seller_id">
+<option value="">Виберіть продавця</option>
+{% for seller in sellers %}
+<option value="{{ seller.id }}">{{ seller.name }}</option>
+{% endfor %}
+</select>
+<button type="submit">Показати</button>
+</form>
+{% if buyers %}
+<h3>Результат:</h3>
+<ul>{% for buyer in buyers %}<li>{{ buyer.name }}</li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}

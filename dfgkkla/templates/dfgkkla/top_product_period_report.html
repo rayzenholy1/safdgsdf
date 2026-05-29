@@ -1,0 +1,11 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Найбільш продаваний товар за період</h2>
+<form method="get">
+<input type="date" name="start_date" value="{{ start_date }}"> - <input type="date" name="end_date" value="{{ end_date }}">
+<button type="submit">Показати</button>
+</form>
+{% if product %}
+<p>{{ product.product__name }} - {{ product.total_quantity }} шт.</p>
+{% endif %}
+{% endblock %}

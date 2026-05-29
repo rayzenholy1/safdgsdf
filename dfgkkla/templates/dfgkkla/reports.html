@@ -1,0 +1,21 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Звіти</h2>
+<h3>Звіти за параметром</h3>
+<ul>
+<li><a href="{% url 'dfgkkla:sellers_buyers_report' %}">Покупці вказаного продавця</a></li>
+<li><a href="{% url 'dfgkkla:sales_by_date_report' %}">Продажі за дату</a></li>
+<li><a href="{% url 'dfgkkla:sellers_by_product_report' %}">Продавці вказаного товару</a></li>
+<li><a href="{% url 'dfgkkla:buyers_by_product_report' %}">Покупці вказаного товару</a></li>
+<li><a href="{% url 'dfgkkla:daily_total_report' %}">Загальна сума продажу за день</a></li>
+</ul>
+<h3>Статистичні звіти</h3>
+<ul>
+<li><a href="{% url 'dfgkkla:top_product_report' %}">Найбільш продаваний товар</a></li>
+<li><a href="{% url 'dfgkkla:top_seller_report' %}">Найкращий продавець</a></li>
+<li><a href="{% url 'dfgkkla:top_buyer_report' %}">Найкращий покупець</a></li>
+<li><a href="{% url 'dfgkkla:top_product_period_report' %}">Найбільш продаваний товар за період</a></li>
+<li><a href="{% url 'dfgkkla:top_seller_period_report' %}">Найкращий продавець за період</a></li>
+<li><a href="{% url 'dfgkkla:top_buyer_period_report' %}">Найкращий покупець за період</a></li>
+</ul>
+{% endblock %}

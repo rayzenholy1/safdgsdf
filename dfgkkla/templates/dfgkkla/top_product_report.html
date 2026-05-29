@@ -1,0 +1,7 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Найбільш продаваний товар</h2>
+{% if product %}
+<p>{{ product.product__name }} - {{ product.total_quantity }} шт.</p>
+{% endif %}
+{% endblock %}

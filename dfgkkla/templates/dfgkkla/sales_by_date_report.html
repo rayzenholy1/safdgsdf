@@ -1,0 +1,12 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Продажі за дату</h2>
+<form method="get">
+<input type="date" name="date" value="{{ date }}">
+<button type="submit">Показати</button>
+</form>
+{% if sales %}
+<h3>Результат:</h3>
+<ul>{% for sale in sales %}<li>{{ sale.product.name }} - {{ sale.buyer.name }} - {{ sale.total_price }} грн</li>{% endfor %}</ul>
+{% endif %}
+{% endblock %}

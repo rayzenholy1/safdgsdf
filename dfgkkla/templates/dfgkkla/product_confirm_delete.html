@@ -1,0 +1,8 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Видалити товар</h2>
+<form method="post">{% csrf_token %}
+Ви впевнені, що хочете видалити {{ object.name }}?
+<button type="submit">Так, видалити</button>
+</form>
+{% endblock %}

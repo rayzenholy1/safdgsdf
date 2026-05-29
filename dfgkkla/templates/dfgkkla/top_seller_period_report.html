@@ -1,0 +1,11 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Найкращий продавець за період</h2>
+<form method="get">
+<input type="date" name="start_date" value="{{ start_date }}"> - <input type="date" name="end_date" value="{{ end_date }}">
+<button type="submit">Показати</button>
+</form>
+{% if seller %}
+<p>{{ seller.seller__name }} - {{ seller.total_sales }} грн</p>
+{% endif %}
+{% endblock %}

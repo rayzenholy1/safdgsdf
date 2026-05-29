@@ -1,0 +1,13 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Продавці</h2>
+<a href="{% url 'dfgkkla:seller_create' %}">Додати продавця</a>
+<ul>
+{% for seller in sellers %}
+<li>{{ seller.name }} - {{ seller.contact_info }}
+    <a href="{% url 'dfgkkla:seller_edit' seller.pk %}">Редагувати</a>
+    <a href="{% url 'dfgkkla:seller_delete' seller.pk %}">Видалити</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}

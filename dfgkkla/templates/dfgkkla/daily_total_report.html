@@ -1,0 +1,11 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Загальна сума продажу за день</h2>
+<form method="get">
+<input type="date" name="date" value="{{ date }}">
+<button type="submit">Показати</button>
+</form>
+{% if date %}
+<h3>Загальна сума: {{ total }} грн</h3>
+{% endif %}
+{% endblock %}

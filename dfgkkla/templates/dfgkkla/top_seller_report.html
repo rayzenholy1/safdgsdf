@@ -1,0 +1,7 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Найкращий продавець</h2>
+{% if seller %}
+<p>{{ seller.seller__name }} - {{ seller.total_sales }} грн</p>
+{% endif %}
+{% endblock %}

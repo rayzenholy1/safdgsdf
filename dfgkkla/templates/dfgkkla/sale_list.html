@@ -1,0 +1,13 @@
+{% extends 'dfgkkla/base.html' %}
+{% block content %}
+<h2>Продажі</h2>
+<a href="{% url 'dfgkkla:sale_create' %}">Додати продаж</a>
+<ul>
+{% for sale in sales %}
+<li>{{ sale.product.name }} - {{ sale.quantity }} шт. - {{ sale.total_price }} грн ({{ sale.sale_date }})
+    <a href="{% url 'dfgkkla:sale_edit' sale.pk %}">Редагувати</a>
+    <a href="{% url 'dfgkkla:sale_delete' sale.pk %}">Видалити</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}
